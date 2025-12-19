@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Школа стилистов и парикмахеров</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        header {
+            background: linear-gradient(135deg, #8e2de2, #4a00e0);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        section {
+            margin: 3rem 0;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4a00e0;
+            margin-bottom: 1.5rem;
+            border-bottom: 2px solid #8e2de2;
+            padding-bottom: 0.5rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #8e2de2;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .photo-item {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .photo-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        .review {
+            background: #f0f8ff;
+            padding: 1rem;
+            border-left: 4px solid #8e2de2;
+            margin: 1rem 0;
+            border-radius: 4px;
+        }
+        .contact-card {
+            display: flex;
+            align-items: center;
+            margin: 1rem 0;
+            padding: 1rem;
+            border: 1px solid #eee;
+            border-radius: 8px;
+        }
+        .contact-photo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1rem;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Школа стилистов и парикмахеров</h1>
+            <p>Профессиональное обучение мастеров красоты с нуля до эксперта</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section id="prices">
+            <h2>Расценки на обучение</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Программа</th>
+                        <th>Длительность</th>
+                        <th>Стоимость</th>
+                        <th>Что входит</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Базовый курс парикмахера</td>
+                        <td>3 месяца</td>
+                        <td>35 000 ₽</td>
+                        <td>Теория, практика, материалы, сертификат</td>
+                    </tr>
+                    <tr>
+                        <td>Стилист-визажист</td>
+                        <td>4 месяца</td>
+                        <td>45 000 ₽</td>
+                        <td>Теория, практика, косметика, сертификат</td>
+                    </tr>
+                    <tr>
+                        <td>Продвинутый курс колористики</td>
+                        <td>2 месяца</td>
+                        <td>25 000 ₽</td>
+                        <td>Практика на моделях, материалы, удостоверение</td>
+                    </tr>
+                    <tr>
+                        <td>Мастер укладки и причёсок</td>
+                        <td>1 месяц</td>
+                        <td>18 000 ₽</td>
+                        <td>Практика, инструменты, сертификат</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="program">
+            <h2>Что будет на занятиях</h2>
+            <ul>
+                <li><strong>Теория:</strong> основы колористики, анатомия волоса, тренды сезона, санитарные нормы.</li>
+                <li><strong>Практика:</strong> отработка техник на манекенах и моделях, работа с профессиональной косметикой.</li>
+                <li><strong>Мастер-классы:</strong> от ведущих стилистов индустрии, разбор реальных кейсов.</li>
+                <li><strong>Портфолио:</strong> создание личного портфолио с фотографиями работ.</li>
+                <li><strong>Экзамен:</strong> итоговая работа, получение сертификата/удостоверения.</li>
+            </ul>
+        </section>
+
+        <section id="gallery">
+            <h2>Наши работы</h2>
+            <div class="gallery">
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/250x200?text=Стрижка+1" alt="Пример стрижки">
+                </div>
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/250x200?text=Окрашивание+1" alt="Пример окрашивания">
+                </div>
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/250x200?text=Причёска+1" alt="Пример причёски">
+                </div>
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/250x200?text=Макияж+1" alt="Пример макияжа">
+                </div>
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/250x200?text=Укладка+1" alt="Пример укладки">
+                </div>
+                <div class="photo-item">
+                    <img src="https://via.placeholder.com/250x200?text=Стиль+1" alt="Пример стиля">
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <h2>Отзывы учеников</h2>
+            <div class="review">
+                <p>«Прошла курс парикмахера за 3 месяца — теперь работаю в топовом салоне! Преподаватели — профессионалы, много практики.»</p>
+                <small>— Анна, выпуск 2024</small>
+            </div>
+            <div class="review">
+                <p>«Очень понравилось обучение колористике: всё чётко, по делу, дали реальные навыки.
